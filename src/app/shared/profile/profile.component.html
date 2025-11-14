@@ -1,0 +1,107 @@
+<div class="min-h-screen bg-gray-50 py-10 px-6 flex flex-col items-center">
+  <!-- Profile Card -->
+  <div class="w-full max-w-4xl bg-white rounded-2xl shadow-lg overflow-hidden">
+    <!-- Header -->
+    <div
+      class="bg-gradient-to-r from-blue-600 to-indigo-600 text-white px-8 py-6 flex flex-col md:flex-row justify-between items-center"
+    >
+      <div class="flex items-center space-x-4">
+        <div
+          class="w-20 h-20 bg-white text-blue-600 flex items-center justify-center rounded-full text-3xl font-bold shadow-md"
+        >
+          {{ user.name?.charAt(0).toUpperCase() }}
+        </div>
+        <div>
+          <h2 class="text-2xl font-semibold">{{ user.name }}</h2>
+          <p class="text-blue-100">{{ user.email }}</p>
+        </div>
+      </div>
+
+      <button
+        (click)="updateProfile()"
+        class="mt-4 md:mt-0 bg-white text-blue-600 px-6 py-2 rounded-lg font-medium hover:bg-blue-50 transition"
+      >
+        Update Profile
+      </button>
+    </div>
+
+    <!-- Editable Info -->
+    <div class="p-8 grid grid-cols-1 md:grid-cols-2 gap-6">
+      <div>
+        <label class="block text-gray-600 font-medium mb-2">Full Name</label>
+        <input
+          [(ngModel)]="user.name"
+          class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none"
+          placeholder="Enter your name"
+        />
+      </div>
+
+      <div>
+        <label class="block text-gray-600 font-medium mb-2">Email Address</label>
+        <input
+          [(ngModel)]="user.email"
+          
+          class="w-full border border-gray-200 rounded-lg px-4 py-2 bg-gray-100 cursor-not-allowed"
+        />
+      </div>
+
+      <div class="md:col-span-2">
+        <label class="block text-gray-600 font-medium mb-2">Phone Number</label>
+        <input
+          [(ngModel)]="user.phone"
+          class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none"
+          placeholder="Enter your phone number"
+        />
+      </div>
+    </div>
+
+    <!-- Actions -->
+    <div class="px-8 pb-6 flex justify-between items-center">
+      <button
+        routerLink="/orders"
+        class="bg-green-600 text-white px-6 py-2 rounded-lg font-medium hover:bg-green-700 transition"
+      >
+        View Orders
+      </button>
+
+      <button
+        (click)="logout()"
+        class="bg-red-600 text-white px-6 py-2 rounded-lg font-medium hover:bg-red-700 transition"
+      >
+        Logout
+      </button>
+    </div>
+  </div>
+
+  <!-- Orders Section -->
+  <div *ngIf="user.orders?.length" class="w-full max-w-4xl mt-10">
+    <h3 class="text-2xl font-semibold text-gray-800 mb-4 border-b pb-2">
+      Recent Orders
+    </h3>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <div
+        *ngFor="let order of user.orders"
+        class="border border-gray-200 rounded-xl p-5 shadow-sm hover:shadow-md transition bg-white"
+      >
+        <div class="flex justify-between items-center mb-3">
+          <h4 class="font-semibold text-gray-800">Order #{{ order.id }}</h4>
+          <span
+            class="text-sm px-3 py-1 rounded-full bg-green-100 text-green-700 font-medium"
+            >Completed</span
+          >
+        </div>
+        <p class="text-gray-600"><strong>Date:</strong> {{ order.date }}</p>
+        <p class="text-gray-600">
+          <strong>Total:</strong> ₹{{ order.total | number }}
+        </p>
+        <button
+          class="mt-3 text-blue-600 hover:underline font-medium"
+          (click)="viewOrderDetails(order)"
+        >
+          View Details →
+        </button>
+      </div>
+    </div>
+  </div>
+</div>

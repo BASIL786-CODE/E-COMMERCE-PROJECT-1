@@ -1,0 +1,58 @@
+<div class="min-h-screen bg-gray-50 p-6">
+  <div class="max-w-6xl mx-auto bg-white rounded-xl shadow-md p-6">
+    <div class="flex justify-between items-center mb-6">
+      <h2 class="text-2xl font-bold text-blue-700">Manage Products</h2>
+      <button
+        (click)="addProduct()"
+        class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-lg"
+      >
+        + Add Product
+      </button>
+    </div>
+
+    <div class="overflow-x-auto">
+      <table class="min-w-full text-left border border-gray-200">
+        <thead class="bg-blue-100 text-gray-700">
+          <tr>
+            <th class="px-4 py-2 border">ID</th>
+            <th class="px-4 py-2 border">Name</th>
+            <th class="px-4 py-2 border">Price</th>
+            <th class="px-4 py-2 border">Category</th>
+            <th class="px-4 py-2 border">Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr
+            *ngFor="let product of products"
+            class="hover:bg-gray-50 border-b"
+          >
+            <td class="px-4 py-2 border">{{ product.id }}</td>
+            <td class="px-4 py-2 border font-medium">{{ product.name }}</td>
+            <td class="px-4 py-2 border">₹{{ product.price }}</td>
+            <td class="px-4 py-2 border">{{ product.category }}</td>
+            <td class="px-4 py-2 border text-center">
+              <button
+                (click)="editProduct(product.id)"
+                class="bg-yellow-400 hover:bg-yellow-500 text-white px-3 py-1 rounded mr-2"
+              >
+                Edit
+              </button>
+              <button
+                (click)="deleteProduct(product.id)"
+                class="bg-red-500 hover:bg-red-600 text-white px-3 py-1 rounded"
+              >
+                Delete
+              </button>
+            </td>
+          </tr>
+          <tr *ngIf="products.length === 0">
+            <td colspan="5" class="text-center py-4 text-gray-500">
+              No products found.
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+

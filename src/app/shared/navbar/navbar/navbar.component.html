@@ -1,0 +1,86 @@
+<!-- src/app/shared/components/navbar/navbar.component.html -->
+<nav class="flex items-center justify-between px-8 py-4 shadow bg-white">
+  <div class="text-2xl font-bold text-blue-600">TechStore</div>
+
+  <ul class="flex items-center gap-6">
+    <li><a routerLink="/home" routerLinkActive="text-blue-600">Home</a></li>
+    <li><a routerLink="/products" routerLinkActive="text-blue-600">Products</a></li>
+
+    <!-- When NOT logged in -->
+    <ng-container *ngIf="!currentUser">
+      <li><a routerLink="/login" class="hover:text-blue-600">Login</a></li>
+      <li>
+        <a
+          routerLink="/signup"
+          class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700"
+        >
+          Sign Up
+        </a>
+      </li>
+    </ng-container>
+
+    <!-- When logged in -->
+    <ng-container *ngIf="currentUser">
+      <li class="text-gray-700 font-semibold">Hi, {{ currentUser.name }}</li>
+      <li>
+  <button
+    routerLink="/cart"
+    class="relative text-gray-600 hover:text-blue-600 transition duration-200"
+    title="Cart"
+  >
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      fill="none"
+      viewBox="0 0 24 24"
+      stroke-width="1.5"
+      stroke="currentColor"
+      class="w-6 h-6"
+    >
+      <path
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        d="M2.25 2.25h2.786a.75.75 0 0 1 .728.546L6.72 6.75m0 0h13.5m-13.5 0l1.395 5.581a.75.75 0 0 0 .728.546h7.605a.75.75 0 0 0 .728-.546L20.22 6.75M9 18.75a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm9 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z"
+      />
+    </svg>
+
+    <span
+      *ngIf="cartCount > 0"
+      class="absolute -top-2 -right-2 bg-red-500 text-white text-xs font-bold px-1.5 py-0.5 rounded-full"
+    >
+      {{ cartCount }}
+    </span>
+  </button>
+</li>
+<li><a routerLink="/wishlist" class="relative flex items-center text-gray-700 hover:text-blue-600">
+  <span class="text-2xl mr-1">❤️</span>
+  <span
+    *ngIf="wishlistCount > 0"
+    class="absolute -top-2 -right-2 bg-red-500 text-white text-xs rounded-full w-5 h-5 flex items-center justify-center"
+  >
+    {{ wishlistCount }}
+  </span>
+</a>
+</li>
+      <li>
+        <button
+          (click)="logout()"
+          class="bg-red-500 text-white px-4 py-2 rounded-lg hover:bg-red-600"
+        >
+          Logout
+        </button>
+      </li>
+      <li>
+        <a
+  routerLink="/profile"
+  class="flex items-center gap-2 text-gray-700 hover:text-blue-600 transition"
+>
+  👤 Profile
+</a>
+
+      </li>
+    </ng-container>
+    
+  </ul>
+ 
+
+</nav>

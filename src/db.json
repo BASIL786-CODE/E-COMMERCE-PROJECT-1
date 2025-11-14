@@ -1,0 +1,581 @@
+{
+  "user": [
+    {
+      "id": "b6a5",
+      "name": "basil",
+      "email": "basilvtpakkadapuraya@gmail.com",
+      "password": "8606211318",
+      "cart": [
+        {
+          "id": "2",
+          "name": "Dell XPS 13",
+          "category": "Laptop",
+          "price": 99999,
+          "brand": "Dell",
+          "description": "13.4-inch InfinityEdge display, Intel i7 13th Gen, 16GB RAM, 512GB SSD.",
+          "image": "assets/images/Dell XPS 13.jpg",
+          "inWishlist": false,
+          "quantity": 3
+        },
+        {
+          "id": "3",
+          "name": "HP Spectre x360",
+          "category": "Laptop",
+          "price": 109999,
+          "brand": "HP",
+          "description": "Convertible 2-in-1 laptop with Intel i7, 16GB RAM, 1TB SSD, 14-inch touchscreen.",
+          "image": "assets/images/1.jpg",
+          "inWishlist": true,
+          "quantity": 1
+        },
+        {
+          "id": "1",
+          "name": "Apple MacBook Air M2",
+          "category": "Laptop",
+          "price": 124999,
+          "brand": "Apple",
+          "description": "Powerful Apple M2 chip, 13.6-inch Retina display, 8GB RAM, 256GB SSD.",
+          "image": "assets/images/Apple MacBook Air M2.jpg",
+          "quantity": 1
+        }
+      ],
+      "role": "admin",
+      "isBlocked": false
+    },
+    {
+      "id": "cc23",
+      "name": "basil",
+      "email": "basiill@gmail.com",
+      "password": "8606211318",
+      "role": "user"
+    },
+    {
+      "id": "7de8",
+      "name": "basil",
+      "email": "basil@gmail.com",
+      "password": "8606211318",
+      "role": "user"
+    },
+    {
+      "id": "cb17",
+      "name": "basil",
+      "email": "basilvtpakkadapuraya@gmail.com",
+      "password": "8606211318",
+      "role": "user"
+    },
+    {
+      "id": "70b6",
+      "name": "yoosuf",
+      "email": "ysf@gmail.com",
+      "password": "123456",
+      "cart": [
+        {
+          "id": "2",
+          "name": "Dell XPS 13",
+          "category": "Laptop",
+          "price": 99999,
+          "brand": "Dell",
+          "description": "13.4-inch InfinityEdge display, Intel i7 13th Gen, 16GB RAM, 512GB SSD.",
+          "image": "assets/images/Dell XPS 13.jpg",
+          "inWishlist": false,
+          "quantity": 1
+        },
+        {
+          "id": "3",
+          "name": "HP Spectre x360",
+          "category": "Laptop",
+          "price": 109999,
+          "brand": "HP",
+          "description": "Convertible 2-in-1 laptop with Intel i7, 16GB RAM, 1TB SSD, 14-inch touchscreen.",
+          "image": "assets/images/1.jpg",
+          "inWishlist": true,
+          "quantity": 1
+        }
+      ],
+      "role": "user"
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "name": "Apple MacBook Air M2",
+      "category": "Laptop",
+      "price": 124999,
+      "brand": "Apple",
+      "description": "Powerful Apple M2 chip, 13.6-inch Retina display, 8GB RAM, 256GB SSD.",
+      "image": "assets/images/Apple MacBook Air M2.jpg"
+    },
+    {
+      "id": "2",
+      "name": "Dell XPS 13",
+      "category": "Laptop",
+      "price": 99999,
+      "brand": "Dell",
+      "description": "13.4-inch InfinityEdge display, Intel i7 13th Gen, 16GB RAM, 512GB SSD.",
+      "image": "assets/images/Dell XPS 13.jpg"
+    },
+    {
+      "id": "3",
+      "name": "HP Spectre x360",
+      "category": "Laptop",
+      "price": 109999,
+      "brand": "HP",
+      "description": "Convertible 2-in-1 laptop with Intel i7, 16GB RAM, 1TB SSD, 14-inch touchscreen.",
+      "image": "assets/images/1.jpg"
+    },
+    {
+      "id": "4",
+      "name": "iPhone 15 Pro",
+      "category": "Smartphone",
+      "price": 139999,
+      "brand": "Apple",
+      "description": "A17 Pro chip, Titanium body, 6.1-inch Super Retina XDR display, 128GB storage.",
+      "image": "assets/images/iphone-15-pro.jpg"
+    },
+    {
+      "id": "5",
+      "name": "Samsung Galaxy S24 Ultra",
+      "category": "Smartphone",
+      "price": 129999,
+      "brand": "Samsung",
+      "description": "Snapdragon 8 Gen 3, 200MP camera, 6.8-inch AMOLED display, 5000mAh battery.",
+      "image": "assets/images/galaxy-s24-ultra.jpg"
+    },
+    {
+      "id": "6",
+      "name": "OnePlus 12",
+      "category": "Smartphone",
+      "price": 69999,
+      "brand": "OnePlus",
+      "description": "120Hz AMOLED display, Snapdragon 8 Gen 3, 50MP camera, 16GB RAM.",
+      "image": "assets/images/oneplus-12.jpg"
+    },
+    {
+      "id": "7",
+      "name": "Sony WH-1000XM5",
+      "category": "Headphones",
+      "price": 29999,
+      "brand": "Sony",
+      "description": "Industry-leading noise cancellation, 30 hours battery life, premium comfort.",
+      "image": "assets/images/sony-wh1000xm5.jpg"
+    },
+    {
+      "id": "8",
+      "name": "Apple AirPods Pro (2nd Gen)",
+      "category": "Headphones",
+      "price": 26999,
+      "brand": "Apple",
+      "description": "Active Noise Cancellation, Adaptive Transparency, MagSafe Charging Case.",
+      "image": "assets/images/airpods-pro-2.jpg"
+    },
+    {
+      "id": "9",
+      "name": "Apple Watch Series 9",
+      "category": "Smartwatch",
+      "price": 45999,
+      "brand": "Apple",
+      "description": "S9 chip, Always-On Retina Display, Advanced health and fitness tracking.",
+      "image": "assets/images/apple-watch-series9.jpg"
+    },
+    {
+      "id": "10",
+      "name": "Samsung Galaxy Watch 6",
+      "category": "Smartwatch",
+      "price": 32999,
+      "brand": "Samsung",
+      "description": "AMOLED display, advanced sleep tracking, heart rate monitoring, GPS.",
+      "image": "assets/images/galaxy-watch-6.jpg"
+    },
+    {
+      "id": "11",
+      "name": "Logitech MX Master 3S",
+      "category": "Accessories",
+      "price": 9999,
+      "brand": "Logitech",
+      "description": "Ergonomic wireless mouse with MagSpeed scrolling and USB-C fast charging.",
+      "image": "assets/images/mx-master-3s.jpg"
+    },
+    {
+      "id": "12",
+      "name": "Anker PowerCore 20000",
+      "category": "Accessories",
+      "price": 4999,
+      "brand": "Anker",
+      "description": "Ultra-high capacity 20000mAh power bank with fast charging and compact design.",
+      "image": "assets/images/anker-powercore.jpg"
+    },
+    {
+      "id": "13",
+      "name": "Asus ROG Zephyrus G14",
+      "category": "Laptop",
+      "price": 139999,
+      "brand": "Asus",
+      "description": "14-inch QHD 165Hz display, AMD Ryzen 9, RTX 4060 GPU, 16GB RAM, 1TB SSD.",
+      "image": "assets/images/asus-rog-g14.jpg"
+    },
+    {
+      "id": "14",
+      "name": "Lenovo Legion 7i",
+      "category": "Laptop",
+      "price": 149999,
+      "brand": "Lenovo",
+      "description": "16-inch WQXGA 165Hz display, Intel i9 13th Gen, RTX 4070, 32GB RAM, 1TB SSD.",
+      "image": "assets/images/2.jpeg"
+    },
+    {
+      "id": "15",
+      "name": "iPad Pro 12.9 (M2)",
+      "category": "Tablet",
+      "price": 119999,
+      "brand": "Apple",
+      "description": "Liquid Retina XDR display, M2 chip, Apple Pencil 2 support, 256GB storage.",
+      "image": "assets/images/3.jpeg"
+    },
+    {
+      "id": "16",
+      "name": "Samsung Galaxy Tab S9 Ultra",
+      "category": "Tablet",
+      "price": 99999,
+      "brand": "Samsung",
+      "description": "14.6-inch AMOLED 120Hz display, Snapdragon 8 Gen 2, S Pen included.",
+      "image": "assets/images/4.webp"
+    },
+    {
+      "id": "17",
+      "name": "Sony PlayStation 5",
+      "category": "Gaming Console",
+      "price": 59999,
+      "brand": "Sony",
+      "description": "Next-gen console with ultra-fast SSD, 4K gaming, DualSense controller.",
+      "image": "assets/images/5.jpeg"
+    },
+    {
+      "id": "18",
+      "name": "Xbox Series X",
+      "category": "Gaming Console",
+      "price": 55999,
+      "brand": "Microsoft",
+      "description": "Powerful gaming console with 4K graphics, 1TB SSD, backward compatibility.",
+      "image": "assets/images/6.jpg"
+    },
+    {
+      "id": "19",
+      "name": "Razer BlackWidow V4 Pro",
+      "category": "Accessories",
+      "price": 22999,
+      "brand": "Razer",
+      "description": "Mechanical gaming keyboard with RGB lighting and customizable macros.",
+      "image": "assets/images/7.jpg"
+    },
+    {
+      "id": "20",
+      "name": "Logitech G Pro X Headset",
+      "category": "Headphones",
+      "price": 16999,
+      "brand": "Logitech",
+      "description": "Professional gaming headset with Blue VO!CE mic and 7.1 surround sound.",
+      "image": "assets/images/8.jpg"
+    },
+    {
+      "id": "21",
+      "name": "GoPro Hero 12 Black",
+      "category": "Camera",
+      "price": 54999,
+      "brand": "GoPro",
+      "description": "5.3K video recording, improved stabilization, waterproof design.",
+      "image": "assets/images/9.jpg"
+    },
+    {
+      "id": "22",
+      "name": "Canon EOS R50",
+      "category": "Camera",
+      "price": 78999,
+      "brand": "Canon",
+      "description": "Compact mirrorless camera with 24.2MP sensor and 4K recording.",
+      "image": "assets/images/10.jpg"
+    },
+    {
+      "id": "23",
+      "name": "Google Pixel 8 Pro",
+      "category": "Smartphone",
+      "price": 105999,
+      "brand": "Google",
+      "description": "Tensor G3 chip, 6.7-inch OLED 120Hz display, AI-enhanced camera system.",
+      "image": "assets/images/11.jpg"
+    },
+    {
+      "id": "24",
+      "name": "Bose QuietComfort Ultra",
+      "category": "Headphones",
+      "price": 34999,
+      "brand": "Bose",
+      "description": "Immersive spatial audio, premium ANC, soft ear cushions, 24-hour battery.",
+      "image": "assets/images/12.jpg"
+    },
+    {
+      "id": "25",
+      "name": "Amazon Echo (5th Gen)",
+      "category": "Smart Home",
+      "price": 7499,
+      "brand": "Amazon",
+      "description": "Smart speaker with Alexa, improved sound, and built-in temperature sensor.",
+      "image": "assets/images/13.jpg"
+    },
+    {
+      "id": "26",
+      "name": "Google Nest Hub 2nd Gen",
+      "category": "Smart Home",
+      "price": 8999,
+      "brand": "Google",
+      "description": "Smart display with Google Assistant and sleep tracking features.",
+      "image": "assets/images/14.jpg"
+    },
+    {
+      "id": "27",
+      "name": "Anker Soundcore Mini 3 Pro",
+      "category": "Speakers",
+      "price": 3999,
+      "brand": "Anker",
+      "description": "Compact Bluetooth speaker with bass boost and 360° sound.",
+      "image": "assets/images/15.jpg"
+    },
+    {
+      "id": "28",
+      "name": "DJI Mini 4 Pro Drone",
+      "category": "Drone",
+      "price": 119999,
+      "brand": "DJI",
+      "description": "Lightweight drone with 4K HDR video, obstacle sensing, and 34-min flight time.",
+      "image": "assets/images/16.jpg"
+    },
+    {
+      "id": "29",
+      "name": "Apple AirTag (4 Pack)",
+      "category": "Accessories",
+      "price": 9990,
+      "brand": "Apple",
+      "description": "Track your belongings using the Find My network. Precision tracking.",
+      "image": "assets/images/17.jpg"
+    },
+    {
+      "id": "30",
+      "name": "Belkin 3-in-1 Wireless Charger",
+      "category": "Accessories",
+      "price": 11999,
+      "brand": "Belkin",
+      "description": "Fast MagSafe charger for iPhone, Apple Watch, and AirPods.",
+      "image": "assets/images/18.jpg"
+    }
+  ],
+  "orders": [
+    {
+      "id": "c917",
+      "items": [
+        {
+          "id": 2,
+          "name": "Dell XPS 13",
+          "category": "Laptop",
+          "price": 99999,
+          "brand": "Dell",
+          "description": "13.4-inch InfinityEdge display, Intel i7 13th Gen, 16GB RAM, 512GB SSD.",
+          "image": "assets/images/Dell XPS 13.jpg",
+          "quantity": 1
+        }
+      ],
+      "totalAmount": 99999,
+      "orderDate": "2025-11-03T03:54:08.377Z",
+      "status": "Pending"
+    },
+    {
+      "id": "64bf",
+      "items": [
+        {
+          "id": 2,
+          "name": "Dell XPS 13",
+          "category": "Laptop",
+          "price": 99999,
+          "brand": "Dell",
+          "description": "13.4-inch InfinityEdge display, Intel i7 13th Gen, 16GB RAM, 512GB SSD.",
+          "image": "assets/images/Dell XPS 13.jpg",
+          "quantity": 1
+        }
+      ],
+      "totalAmount": 99999,
+      "orderDate": "2025-11-03T06:47:07.000Z",
+      "status": "Shipped"
+    },
+    {
+      "id": "131d",
+      "items": [
+        {
+          "id": "1",
+          "name": "Apple MacBook Air M2",
+          "category": "Laptop",
+          "price": 124999,
+          "brand": "Apple",
+          "description": "Powerful Apple M2 chip, 13.6-inch Retina display, 8GB RAM, 256GB SSD.",
+          "image": "assets/images/Apple MacBook Air M2.jpg",
+          "inWishlist": false,
+          "quantity": 2
+        }
+      ],
+      "totalAmount": 249998,
+      "orderDate": "2025-11-03T09:11:48.870Z",
+      "status": "Delivered"
+    },
+    {
+      "id": "e9a5",
+      "items": [
+        {
+          "id": "3",
+          "name": "HP Spectre x360",
+          "category": "Laptop",
+          "price": 109999,
+          "brand": "HP",
+          "description": "Convertible 2-in-1 laptop with Intel i7, 16GB RAM, 1TB SSD, 14-inch touchscreen.",
+          "image": "assets/images/1.jpg",
+          "inWishlist": false,
+          "quantity": 1
+        }
+      ],
+      "totalAmount": 109999,
+      "orderDate": "2025-11-03T09:12:20.693Z",
+      "status": "Cancelled"
+    },
+    {
+      "id": "d068",
+      "items": [
+        {
+          "id": "3",
+          "name": "HP Spectre x360",
+          "category": "Laptop",
+          "price": 109999,
+          "brand": "HP",
+          "description": "Convertible 2-in-1 laptop with Intel i7, 16GB RAM, 1TB SSD, 14-inch touchscreen.",
+          "image": "assets/images/1.jpg",
+          "inWishlist": false,
+          "quantity": 1
+        }
+      ],
+      "totalAmount": 109999,
+      "orderDate": "2025-11-04T08:43:48.621Z",
+      "status": "Placed"
+    },
+    {
+      "id": "aed5",
+      "userId": "b6a5",
+      "items": [
+        {
+          "id": "3",
+          "name": "HP Spectre x360",
+          "category": "Laptop",
+          "price": 109999,
+          "brand": "HP",
+          "description": "Convertible 2-in-1 laptop with Intel i7, 16GB RAM, 1TB SSD, 14-inch touchscreen.",
+          "image": "assets/images/1.jpg",
+          "inWishlist": true,
+          "quantity": 2
+        }
+      ],
+      "totalAmount": 219998,
+      "orderDate": "2025-11-04T09:11:00.896Z",
+      "status": "placed"
+    },
+    {
+      "id": "90ed",
+      "userId": "70b6",
+      "items": [
+        {
+          "id": "3",
+          "name": "HP Spectre x360",
+          "category": "Laptop",
+          "price": 109999,
+          "brand": "HP",
+          "description": "Convertible 2-in-1 laptop with Intel i7, 16GB RAM, 1TB SSD, 14-inch touchscreen.",
+          "image": "assets/images/1.jpg",
+          "inWishlist": true,
+          "quantity": 5
+        }
+      ],
+      "totalAmount": 549995,
+      "orderDate": "2025-11-04T09:18:33.758Z",
+      "status": "placed"
+    },
+    {
+      "id": "1762250613125",
+      "userDetails": {
+        "name": "abc",
+        "email": "abc@gmail.com",
+        "address": "123street,kerala,india,676304",
+        "city": "kerala",
+        "pincode": "676304",
+        "payment": "cod"
+      },
+      "items": [
+        {
+          "id": "2",
+          "name": "Dell XPS 13",
+          "category": "Laptop",
+          "price": 99999,
+          "brand": "Dell",
+          "description": "13.4-inch InfinityEdge display, Intel i7 13th Gen, 16GB RAM, 512GB SSD.",
+          "image": "assets/images/Dell XPS 13.jpg",
+          "inWishlist": false,
+          "quantity": 1
+        },
+        {
+          "id": "3",
+          "name": "HP Spectre x360",
+          "category": "Laptop",
+          "price": 109999,
+          "brand": "HP",
+          "description": "Convertible 2-in-1 laptop with Intel i7, 16GB RAM, 1TB SSD, 14-inch touchscreen.",
+          "image": "assets/images/1.jpg",
+          "inWishlist": true,
+          "quantity": 1
+        }
+      ],
+      "totalAmount": 209998,
+      "orderDate": "2025-11-04T10:03:33.125Z",
+      "status": "placed"
+    },
+    {
+      "id": "1762251567849",
+      "userDetails": {
+        "name": "basil",
+        "email": "basilvtpakkadapuraya@gmail.com",
+        "address": "123street,malappuram,kerala,676304",
+        "city": "malappuram",
+        "pincode": "676304",
+        "payment": "cod"
+      },
+      "items": [
+        {
+          "id": "2",
+          "name": "Dell XPS 13",
+          "category": "Laptop",
+          "price": 99999,
+          "brand": "Dell",
+          "description": "13.4-inch InfinityEdge display, Intel i7 13th Gen, 16GB RAM, 512GB SSD.",
+          "image": "assets/images/Dell XPS 13.jpg",
+          "inWishlist": false,
+          "quantity": 3
+        },
+        {
+          "id": "3",
+          "name": "HP Spectre x360",
+          "category": "Laptop",
+          "price": 109999,
+          "brand": "HP",
+          "description": "Convertible 2-in-1 laptop with Intel i7, 16GB RAM, 1TB SSD, 14-inch touchscreen.",
+          "image": "assets/images/1.jpg",
+          "inWishlist": true,
+          "quantity": 1
+        }
+      ],
+      "totalAmount": 409996,
+      "orderDate": "2025-11-04T10:19:27.849Z",
+      "status": "placed"
+    }
+  ]
+}

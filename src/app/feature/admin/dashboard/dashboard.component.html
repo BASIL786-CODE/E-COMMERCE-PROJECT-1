@@ -1,0 +1,69 @@
+<div class="min-h-screen bg-gray-50 p-6">
+  <!-- Header -->
+  <div class="flex justify-between items-center mb-6">
+    <h2 class="text-3xl font-bold text-blue-700">Admin Dashboard</h2>
+
+    <!-- Navigation Buttons -->
+    <div class="space-x-2">
+      <a
+        routerLink="/overview"
+        routerLinkActive="bg-blue-800"
+        class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition"
+        >Dashboard</a
+      >
+
+      <a
+        routerLink="/users"
+        routerLinkActive="bg-green-800"
+        class="bg-green-600 text-white px-4 py-2 rounded-lg hover:bg-green-700 transition"
+        >Manage Users</a
+      >
+
+      <a
+        routerLink="/product"
+        routerLinkActive="bg-purple-800"
+        class="bg-purple-600 text-white px-4 py-2 rounded-lg hover:bg-purple-700 transition"
+        >Manage Products</a
+      >
+
+      <a
+        routerLink="/order"
+        routerLinkActive="bg-yellow-800"
+        class="bg-yellow-600 text-white px-4 py-2 rounded-lg hover:bg-yellow-700 transition"
+        >Manage Orders</a
+      >
+    </div>
+  </div>
+
+  <!-- Dashboard Cards -->
+  <div class="grid grid-cols-1 md:grid-cols-4 gap-6 mb-10">
+    <div class="bg-blue-100 p-4 rounded-xl text-center shadow">
+      <h3 class="text-lg font-semibold">Products</h3>
+      <p class="text-2xl font-bold text-blue-700">{{ totalProducts }}</p>
+    </div>
+    <div class="bg-green-100 p-4 rounded-xl text-center shadow">
+      <h3 class="text-lg font-semibold">Users</h3>
+      <p class="text-2xl font-bold text-green-700">{{ totalUsers }}</p>
+    </div>
+    <div class="bg-yellow-100 p-4 rounded-xl text-center shadow">
+      <h3 class="text-lg font-semibold">Sales</h3>
+      <p class="text-2xl font-bold text-yellow-700">{{ totalOrders }}</p>
+    </div>
+    <div class="bg-pink-100 p-4 rounded-xl text-center shadow">
+      <h3 class="text-lg font-semibold">Revenue</h3>
+      <p class="text-2xl font-bold text-pink-700">
+        ₹{{ totalRevenue | number }}
+      </p>
+    </div>
+  </div>
+
+  <!-- Chart Section -->
+  <div class="bg-white p-6 rounded-xl shadow">
+    <h3 class="text-xl font-semibold mb-4 text-gray-700">Revenue Chart</h3>
+ <canvas baseChart
+  [data]="salesData"
+  [type]="'bar'">
+</canvas>
+
+  </div>
+</div>
